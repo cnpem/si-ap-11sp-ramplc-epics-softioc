@@ -1,6 +1,7 @@
 record(ao, "$(P)$(R)CurrentStep-SP") {
     field(DESC, "Step of the current ramp")
     field(EGU, "A")
+    field(PINI, "YES")
     field(OUT, "$(P)$(R)CurrentStep-RB PP")
 }
 
