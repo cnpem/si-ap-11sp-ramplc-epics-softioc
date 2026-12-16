@@ -14,6 +14,7 @@ DBD += SoftRamplc.dbd
 
 # SoftRamplc.dbd will be made up from these files:
 SoftRamplc_DBD += base.dbd
+SoftRamplc_DBD += asSupport.dbd
 
 # Include dbd files from all support applications:
 #SoftRamplc_DBD += xxx.dbd
@@ -30,6 +31,8 @@ SoftRamplc_SRCS_vxWorks += -nil-
 
 # Add support from base/src/vxWorks if needed
 #SoftRamplc_OBJS_vxWorks += $(EPICS_BASE_BIN)/vxComLibrary
+
+SoftRamplc_LIBS += autosave
 
 # Finally link to the EPICS Base libraries
 SoftRamplc_LIBS += $(EPICS_BASE_IOC_LIBS)

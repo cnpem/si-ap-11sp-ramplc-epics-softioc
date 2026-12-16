@@ -18,4 +18,7 @@ dbLoadRecords("$(TOP)/db/vertical-coils.db", "P=$(P), R=$(R)")
 dbLoadRecords("$(TOP)/db/coils.db", "P=$(P), R=$(R)")
 
 cd "${TOP}/iocBoot/${IOC}"
+
+< autosave.cmd
+
 iocInit

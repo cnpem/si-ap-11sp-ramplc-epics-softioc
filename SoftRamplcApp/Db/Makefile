@@ -10,6 +10,8 @@ DB += global-ramp-config.db
 DB += coils.db
 DB += vertical-coils.db
 
+DB_INSTALLS += $(AUTOSAVE)/db/save_restoreStatus.db
+
 #----------------------------------------------------
 # If <anyname>.db template is not named <anyname>*.template add
 # <anyname>_template = <templatename>
