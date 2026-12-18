@@ -1,7 +1,10 @@
-# Write same setpoint for all vertical coils
+# Write same setpoint for all vertical coils when writing is enabled
 
 record(dfanout, "$(P)PS-LCV:Current-SP")
 {
+    field(SDIS, "$(P)$(R)Writing-Sts")
+    field(DISV, 0)
+
     field(OUTA, "$(P)PS-LCV-1:Current-SP PP")
     field(OUTB, "$(P)PS-LCV-2:Current-SP PP")
 }
